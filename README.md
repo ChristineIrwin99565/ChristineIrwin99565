@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hey there, I'm ChristineIrwin99565 🔥
 
-<!--
-**ChristineIrwin99565/ChristineIrwin99565** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Build engineer · Python
 
-Here are some ideas to get you started:
+> Hi everyone, I'm a security researcher. Playing with databases. Building things with Python, Go & Rust. Never far from cycling. Speaks Italian. 🎲 🪐
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** JavaScript & Node.js, Go & PostgreSQL, Kotlin, Python, Scala, TypeScript, React & Node.js
+
+### Curious about
+
+- developer tooling
+- CLI design
+
+### Away from the keyboard
+
+- Into origami and board games
+- Collecting hobbies faster than time
+
+### A few things about me
+
+- 🌱 Learning English and Spanish
+- ⚡ Into football and electronics
+- 📍 Based in Gdansk Poland
+
+### Spoken languages
+
+- Native Swedish, learning Finnish
+
+---
+
+_Any fool can write code that a computer can understand. — Martin Fowler_
